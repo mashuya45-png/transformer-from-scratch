@@ -1,0 +1,3 @@
+Validation Loss: 0.0247
+Perplexity: 1.02
+Vocabulary Size: 65

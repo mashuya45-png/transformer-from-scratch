@@ -1,0 +1,84 @@
+
+HYPERPARAMETER SENSITIVITY ANALYSIS REPORT
+==========================================
+
+SUMMARY:
+--------
+Total configurations tested: 19
+Best configuration: Medium
+Worst configuration: LR 1e-04
+
+BEST CONFIGURATION DETAILS:
+--------------------------
+Label: Medium
+Loss: 2.6796
+Parameters: 2,141,761
+Training Time: 1.17s
+Configuration: {
+  "d_model": 256,
+  "num_layers": 4,
+  "num_heads": 8,
+  "d_ff": 512,
+  "label": "Medium"
+}
+
+PERFORMANCE RANGE:
+-----------------
+Minimum Loss: 2.6796
+Maximum Loss: 3.6972
+Range: 1.0176
+
+DETAILED RESULTS:
+----------------
+
+ 1. Medium          | Loss: 2.6796 | Params:   2.14M | Time: 1.17s
+
+ 2. LR 5e-03        | Loss: 2.7077 | Params:   0.28M | Time: 0.70s
+
+ 3. LR 1e-02        | Loss: 2.7944 | Params:   0.28M | Time: 0.67s
+
+ 4. FFN 2048        | Loss: 2.8077 | Params:   1.20M | Time: 0.84s
+
+ 5. FFN 1024        | Loss: 2.8293 | Params:   0.68M | Time: 0.73s
+
+ 6. FFN 512         | Loss: 2.8724 | Params:   0.41M | Time: 0.73s
+
+ 7. Small           | Loss: 2.8957 | Params:   0.28M | Time: 0.72s
+
+ 8. FFN 256         | Loss: 2.8999 | Params:   0.28M | Time: 0.77s
+
+ 9. LR 1e-03        | Loss: 2.9097 | Params:   0.28M | Time: 0.71s
+
+10. 1 Heads         | Loss: 2.9144 | Params:   0.28M | Time: 0.68s
+
+11. 2 Heads         | Loss: 2.9144 | Params:   0.28M | Time: 0.61s
+
+12. 16 Heads        | Loss: 2.9173 | Params:   0.28M | Time: 0.74s
+
+13. 8 Heads         | Loss: 2.9266 | Params:   0.28M | Time: 0.72s
+
+14. 4 Heads         | Loss: 2.9457 | Params:   0.28M | Time: 0.71s
+
+15. Large           | Loss: 2.9465 | Params:  12.68M | Time: 3.26s
+
+16. FFN 128         | Loss: 2.9582 | Params:   0.22M | Time: 0.68s
+
+17. LR 5e-04        | Loss: 3.1112 | Params:   0.28M | Time: 0.71s
+
+18. Tiny            | Loss: 3.2952 | Params:   0.04M | Time: 0.71s
+
+19. LR 1e-04        | Loss: 3.6972 | Params:   0.28M | Time: 0.70s
+
+
+OBSERVATIONS:
+------------
+1. The analysis tested various model configurations for sensitivity.
+2. Performance was measured by training loss after limited training.
+3. Parameter counts range from 41,857 to 12,683,329.
+4. Training times range from 0.61s to 3.26s.
+
+CONCLUSIONS:
+-----------
+- Best performance was achieved with: Medium
+- Consider trade-offs between model size, training time, and performance.
+- Further tuning of the best configuration is recommended.

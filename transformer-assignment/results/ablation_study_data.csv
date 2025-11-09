@@ -1,0 +1,6 @@
+name,loss,num_params,config
+Baseline,3.0460837041178057,413249,"{'name': 'Baseline', 'd_model': 128, 'num_heads': 4, 'num_layers': 2, 'd_ff': 512, 'use_pos_encoding': True, 'use_residual': True, 'use_layernorm': True}"
+No Positional Encoding,3.024217636354508,413249,"{'name': 'No Positional Encoding', 'd_model': 128, 'num_heads': 4, 'num_layers': 2, 'd_ff': 512, 'use_pos_encoding': False, 'use_residual': True, 'use_layernorm': True}"
+Single Layer,3.1105161251560336,214977,"{'name': 'Single Layer', 'd_model': 128, 'num_heads': 4, 'num_layers': 1, 'd_ff': 512, 'use_pos_encoding': True, 'use_residual': True, 'use_layernorm': True}"
+Single Head,3.071164669529084,413249,"{'name': 'Single Head', 'd_model': 128, 'num_heads': 1, 'num_layers': 2, 'd_ff': 512, 'use_pos_encoding': True, 'use_residual': True, 'use_layernorm': True}"
+No Residual,3.0782302502662904,281153,"{'name': 'No Residual', 'd_model': 128, 'num_heads': 4, 'num_layers': 2, 'd_ff': 512, 'use_pos_encoding': True, 'use_residual': False, 'use_layernorm': True}"

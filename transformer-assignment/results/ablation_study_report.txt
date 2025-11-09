@@ -1,0 +1,57 @@
+
+ABLATION STUDY REPORT
+=====================
+
+Purpose: Evaluate the importance of different Transformer components by systematically removing them.
+
+BASELINE CONFIGURATION:
+-----------------------
+Name: Baseline
+Loss: 3.0461
+Parameters: 413,249
+
+ABLATION RESULTS:
+----------------
+
+Baseline:
+  Loss: 3.0461
+  Parameters: 413,249
+  Relative Performance: 1.00x
+
+No Positional Encoding:
+  Loss: 3.0242
+  Parameters: 413,249
+  Relative Performance: 1.01x
+  Performance Change: -0.7%
+
+Single Layer:
+  Loss: 3.1105
+  Parameters: 214,977
+  Relative Performance: 0.98x
+  Performance Change: +2.1%
+
+Single Head:
+  Loss: 3.0712
+  Parameters: 413,249
+  Relative Performance: 0.99x
+  Performance Change: +0.8%
+
+No Residual:
+  Loss: 3.0782
+  Parameters: 281,153
+  Relative Performance: 0.99x
+  Performance Change: +1.1%
+
+KEY FINDINGS:
+------------
+- No Positional Encoding: -0.7% change in loss
+- Single Layer: +2.1% change in loss
+- Single Head: +0.8% change in loss
+- No Residual: +1.1% change in loss
+
+CONCLUSIONS:
+-----------
+1. The most critical components can be identified by the largest performance degradation.
+2. Components causing >50% performance drop are essential.
+3. Components causing <10% performance drop may be optimized or removed.
+4. This analysis helps understand the Transformer architecture better.

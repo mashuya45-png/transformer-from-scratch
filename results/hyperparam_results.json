@@ -1,0 +1,273 @@
+[
+  {
+    "label": "Tiny",
+    "avg_loss": 3.2951655715119603,
+    "training_time": 0.7067787647247314,
+    "num_params": 41857,
+    "params_millions": 0.041857,
+    "config": {
+      "d_model": 64,
+      "num_layers": 1,
+      "num_heads": 2,
+      "d_ff": 128,
+      "label": "Tiny"
+    }
+  },
+  {
+    "label": "Small",
+    "avg_loss": 2.8957492136487772,
+    "training_time": 0.7190535068511963,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "label": "Small"
+    }
+  },
+  {
+    "label": "Medium",
+    "avg_loss": 2.679635309705547,
+    "training_time": 1.1658105850219727,
+    "num_params": 2141761,
+    "params_millions": 2.141761,
+    "config": {
+      "d_model": 256,
+      "num_layers": 4,
+      "num_heads": 8,
+      "d_ff": 512,
+      "label": "Medium"
+    }
+  },
+  {
+    "label": "Large",
+    "avg_loss": 2.946508113075705,
+    "training_time": 3.258657693862915,
+    "num_params": 12683329,
+    "params_millions": 12.683329,
+    "config": {
+      "d_model": 512,
+      "num_layers": 6,
+      "num_heads": 8,
+      "d_ff": 1024,
+      "label": "Large"
+    }
+  },
+  {
+    "label": "1 Heads",
+    "avg_loss": 2.9143777454600617,
+    "training_time": 0.6751217842102051,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 1,
+      "label": "1 Heads"
+    }
+  },
+  {
+    "label": "2 Heads",
+    "avg_loss": 2.9143958933213177,
+    "training_time": 0.6088559627532959,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 2,
+      "label": "2 Heads"
+    }
+  },
+  {
+    "label": "4 Heads",
+    "avg_loss": 2.9456949607998717,
+    "training_time": 0.7094461917877197,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 4,
+      "label": "4 Heads"
+    }
+  },
+  {
+    "label": "8 Heads",
+    "avg_loss": 2.92661452293396,
+    "training_time": 0.7163362503051758,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 8,
+      "label": "8 Heads"
+    }
+  },
+  {
+    "label": "16 Heads",
+    "avg_loss": 2.9173214996562287,
+    "training_time": 0.7449729442596436,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 16,
+      "label": "16 Heads"
+    }
+  },
+  {
+    "label": "LR 1e-04",
+    "avg_loss": 3.6972303764492858,
+    "training_time": 0.7038195133209229,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.0001,
+      "label": "LR 1e-04"
+    }
+  },
+  {
+    "label": "LR 5e-04",
+    "avg_loss": 3.111186658634859,
+    "training_time": 0.7058384418487549,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.0005,
+      "label": "LR 5e-04"
+    }
+  },
+  {
+    "label": "LR 1e-03",
+    "avg_loss": 2.909733664755728,
+    "training_time": 0.7145605087280273,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.001,
+      "label": "LR 1e-03"
+    }
+  },
+  {
+    "label": "LR 5e-03",
+    "avg_loss": 2.707673802095301,
+    "training_time": 0.7034499645233154,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.005,
+      "label": "LR 5e-03"
+    }
+  },
+  {
+    "label": "LR 1e-02",
+    "avg_loss": 2.794427647310145,
+    "training_time": 0.6661956310272217,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.01,
+      "label": "LR 1e-02"
+    }
+  },
+  {
+    "label": "FFN 128",
+    "avg_loss": 2.9581906047521853,
+    "training_time": 0.6808550357818604,
+    "num_params": 215873,
+    "params_millions": 0.215873,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 128,
+      "label": "FFN 128"
+    }
+  },
+  {
+    "label": "FFN 256",
+    "avg_loss": 2.899869876749375,
+    "training_time": 0.7701559066772461,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "label": "FFN 256"
+    }
+  },
+  {
+    "label": "FFN 512",
+    "avg_loss": 2.872377311482149,
+    "training_time": 0.7277507781982422,
+    "num_params": 413249,
+    "params_millions": 0.413249,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 512,
+      "label": "FFN 512"
+    }
+  },
+  {
+    "label": "FFN 1024",
+    "avg_loss": 2.8293355866974474,
+    "training_time": 0.7272207736968994,
+    "num_params": 676417,
+    "params_millions": 0.676417,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 1024,
+      "label": "FFN 1024"
+    }
+  },
+  {
+    "label": "FFN 2048",
+    "avg_loss": 2.807682200974109,
+    "training_time": 0.8425726890563965,
+    "num_params": 1202753,
+    "params_millions": 1.202753,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 2048,
+      "label": "FFN 2048"
+    }
+  }
+]

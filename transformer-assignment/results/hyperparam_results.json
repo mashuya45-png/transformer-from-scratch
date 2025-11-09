@@ -1,0 +1,273 @@
+[
+  {
+    "label": "Tiny",
+    "avg_loss": 3.316527712578867,
+    "training_time": 0.7816598415374756,
+    "num_params": 41857,
+    "params_millions": 0.041857,
+    "config": {
+      "d_model": 64,
+      "num_layers": 1,
+      "num_heads": 2,
+      "d_ff": 128,
+      "label": "Tiny"
+    }
+  },
+  {
+    "label": "Small",
+    "avg_loss": 2.91988823928085,
+    "training_time": 0.6278681755065918,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "label": "Small"
+    }
+  },
+  {
+    "label": "Medium",
+    "avg_loss": 2.709392599031037,
+    "training_time": 1.104320764541626,
+    "num_params": 2141761,
+    "params_millions": 2.141761,
+    "config": {
+      "d_model": 256,
+      "num_layers": 4,
+      "num_heads": 8,
+      "d_ff": 512,
+      "label": "Medium"
+    }
+  },
+  {
+    "label": "Large",
+    "avg_loss": 2.942351560966641,
+    "training_time": 2.2736947536468506,
+    "num_params": 12683329,
+    "params_millions": 12.683329,
+    "config": {
+      "d_model": 512,
+      "num_layers": 6,
+      "num_heads": 8,
+      "d_ff": 1024,
+      "label": "Large"
+    }
+  },
+  {
+    "label": "1 Heads",
+    "avg_loss": 2.9106896624845615,
+    "training_time": 0.6962594985961914,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 1,
+      "label": "1 Heads"
+    }
+  },
+  {
+    "label": "2 Heads",
+    "avg_loss": 2.9179609289356305,
+    "training_time": 0.6249244213104248,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 2,
+      "label": "2 Heads"
+    }
+  },
+  {
+    "label": "4 Heads",
+    "avg_loss": 2.9232978961047005,
+    "training_time": 0.6040945053100586,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 4,
+      "label": "4 Heads"
+    }
+  },
+  {
+    "label": "8 Heads",
+    "avg_loss": 2.9001161210677204,
+    "training_time": 0.744145393371582,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 8,
+      "label": "8 Heads"
+    }
+  },
+  {
+    "label": "16 Heads",
+    "avg_loss": 2.9240590217066744,
+    "training_time": 0.6244568824768066,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "d_ff": 256,
+      "num_heads": 16,
+      "label": "16 Heads"
+    }
+  },
+  {
+    "label": "LR 1e-04",
+    "avg_loss": 3.7337616331437053,
+    "training_time": 0.6344449520111084,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.0001,
+      "label": "LR 1e-04"
+    }
+  },
+  {
+    "label": "LR 5e-04",
+    "avg_loss": 3.059726205526614,
+    "training_time": 0.7800376415252686,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.0005,
+      "label": "LR 5e-04"
+    }
+  },
+  {
+    "label": "LR 1e-03",
+    "avg_loss": 2.9287862590714995,
+    "training_time": 0.6734428405761719,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.001,
+      "label": "LR 1e-03"
+    }
+  },
+  {
+    "label": "LR 5e-03",
+    "avg_loss": 2.72178661589529,
+    "training_time": 0.49636316299438477,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.005,
+      "label": "LR 5e-03"
+    }
+  },
+  {
+    "label": "LR 1e-02",
+    "avg_loss": 2.785192288604437,
+    "training_time": 0.7065839767456055,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "learning_rate": 0.01,
+      "label": "LR 1e-02"
+    }
+  },
+  {
+    "label": "FFN 128",
+    "avg_loss": 2.971245863858391,
+    "training_time": 0.5546591281890869,
+    "num_params": 215873,
+    "params_millions": 0.215873,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 128,
+      "label": "FFN 128"
+    }
+  },
+  {
+    "label": "FFN 256",
+    "avg_loss": 2.9398542806213976,
+    "training_time": 0.565413236618042,
+    "num_params": 281665,
+    "params_millions": 0.281665,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 256,
+      "label": "FFN 256"
+    }
+  },
+  {
+    "label": "FFN 512",
+    "avg_loss": 2.8491399101182524,
+    "training_time": 0.6192836761474609,
+    "num_params": 413249,
+    "params_millions": 0.413249,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 512,
+      "label": "FFN 512"
+    }
+  },
+  {
+    "label": "FFN 1024",
+    "avg_loss": 2.8377461059420717,
+    "training_time": 0.6227648258209229,
+    "num_params": 676417,
+    "params_millions": 0.676417,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 1024,
+      "label": "FFN 1024"
+    }
+  },
+  {
+    "label": "FFN 2048",
+    "avg_loss": 2.7900430454927334,
+    "training_time": 0.647984504699707,
+    "num_params": 1202753,
+    "params_millions": 1.202753,
+    "config": {
+      "d_model": 128,
+      "num_layers": 2,
+      "num_heads": 4,
+      "d_ff": 2048,
+      "label": "FFN 2048"
+    }
+  }
+]

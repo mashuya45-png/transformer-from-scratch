@@ -1,0 +1,29 @@
+=== 模型生成的文本样本 ===
+起始字符串: ROMEO:
+生成长度: 500 字符
+温度参数: 0.8
+
+完整生成结果:
+ROMEO:
+My?
+Anonof oavoooooooooooooo, oonou ou ouofooo orororor oto e t g ogougotououtorstort ss thes atheay, ce, isess t tocofooooootoo ooooooooo ooooooo o ooo, toou u bout,
+ORGENH:
+Tat batatlatlo llal llllllllllllilllllllllll.
+MANNING:
+
+
+
+I;
+Maat a w a u oou o o nat an an anan  as tentofod oulooepatou apoond, wowoooutoo atuss.
+TKIONG IONENQNS: MBUHe.
+HANGENNTEN:
+N
+KO:
+
+
+Th he thie hithe he: his this hyath t his his u f ce bee g dshy way to yoo ooo ooouoou soousou ws ou itouto ooisoon toonos ooucoooou
+
+前50个字符:
+ROMEO:
+My?
+Anonof oavoooooooooooooo, oonou ou ouof
